@@ -1,0 +1,230 @@
+** Drc report for brake_relay_board.kicad_pcb **
+** Created on 2026-12-01T12:33:52 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 29 DRC violations **
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4.6000 mm, 13.6000 mm): PCB text '24V TB' on F.Silkscreen
+    @(17.8500 mm, 13.3500 mm): Segment of K1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4.6000 mm, 36.3000 mm): PCB text 'B+L' on F.Silkscreen
+    @(1.1500 mm, 36.0500 mm): Segment of K1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(2.0000 mm, 13.8000 mm): Reference field of J1
+    @(17.8500 mm, 13.3500 mm): Segment of K1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(18.3000 mm, 35.8000 mm): Reference field of J2
+    @(17.8500 mm, 36.0500 mm): Segment of K1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(17.8500 mm, 13.3500 mm): Segment of K1 on F.Silkscreen
+    @(9.6800 mm, 13.6000 mm): PCB text 'GND' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(17.8500 mm, 13.3500 mm): Segment of K1 on F.Silkscreen
+    @(14.7600 mm, 13.6000 mm): PCB text 'E24V' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(9.6800 mm, 13.6000 mm): PCB text 'GND' on F.Silkscreen
+    @(8.5000 mm, 13.0900 mm): Segment of K1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4.6000 mm, 36.3000 mm): PCB text 'B+L' on F.Silkscreen
+    @(4.3000 mm, 36.6900 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(1.1500 mm, 36.0500 mm): Segment of K1 on F.Silkscreen
+    @(9.6800 mm, 36.3000 mm): PCB text 'B-L' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(15.0600 mm, 13.2100 mm): Segment of J1 on F.Silkscreen
+    @(14.7600 mm, 13.6000 mm): PCB text 'E24V' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(14.4600 mm, 13.2100 mm): Segment of J1 on F.Silkscreen
+    @(14.7600 mm, 13.6000 mm): PCB text 'E24V' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(14.7600 mm, 12.6100 mm): Segment of J1 on F.Silkscreen
+    @(14.7600 mm, 13.6000 mm): PCB text 'E24V' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(14.7600 mm, 36.3000 mm): PCB text 'DRV' on F.Silkscreen
+    @(1.1500 mm, 36.0500 mm): Segment of K1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(18.3000 mm, 35.8000 mm): Reference field of J2
+    @(1.1500 mm, 36.0500 mm): Segment of K1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(23.4500 mm, 36.3000 mm): PCB text 'B+R' on F.Silkscreen
+    @(23.1500 mm, 36.6900 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(28.6000 mm, 13.6000 mm): PCB text 'B24V' on F.Silkscreen
+    @(28.3000 mm, 13.2100 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(28.6000 mm, 13.6000 mm): PCB text 'B24V' on F.Silkscreen
+    @(28.6000 mm, 12.6100 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(28.6000 mm, 13.6000 mm): PCB text 'B24V' on F.Silkscreen
+    @(28.9000 mm, 13.2100 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(33.6400 mm, 31.5600 mm): Rectangle of J5 on F.Silkscreen
+    @(39.6000 mm, 31.4000 mm): PCB text 'BRK L-' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(38.8500 mm, 24.7000 mm): Segment of J5 on F.Silkscreen
+    @(39.6000 mm, 25.6000 mm): PCB text 'BRK R-' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(39.6000 mm, 31.4000 mm): PCB text 'BRK L-' on F.Silkscreen
+    @(35.9000 mm, 31.5500 mm): Segment of J5 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(39.6000 mm, 25.6000 mm): PCB text 'BRK R-' on F.Silkscreen
+    @(36.1000 mm, 26.5000 mm): PTH pad 2 [/BRK_R-] of J5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(39.0000 mm, 19.0000 mm): PCB text 'BRAKE RELAY BOARD REV A' on B.Silkscreen
+    @(21.3000 mm, 19.5000 mm): PTH pad 1 [/COM] of F1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(39.0000 mm, 20.4000 mm): PCB text 'J1 IN: 1=E_24V 2=GND 3=+24V TB' on B.Silkscreen
+    @(21.3000 mm, 19.5000 mm): PTH pad 1 [/COM] of F1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(39.0000 mm, 26.0000 mm): PCB text 'J5 JST: 1=BRK L- 2=BRK R-' on B.Silkscreen
+    @(36.1000 mm, 26.5000 mm): PTH pad 2 [/BRK_R-] of J5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(39.0000 mm, 27.4000 mm): PCB text 'K1 G5LE-1 DC24  F1 BLADE' on B.Silkscreen
+    @(36.1000 mm, 26.5000 mm): PTH pad 2 [/BRK_R-] of J5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(39.0000 mm, 24.6000 mm): PCB text 'J2/J3: 1=B+ 2=B- 3=DRV J3/2,5' on B.Silkscreen
+    @(21.3000 mm, 23.9000 mm): PTH pad 2 [/BRAKE_24V] of F1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(39.0000 mm, 26.0000 mm): PCB text 'J5 JST: 1=BRK L- 2=BRK R-' on B.Silkscreen
+    @(21.3000 mm, 27.4000 mm): PTH pad 2 [/BRAKE_24V] of F1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(39.0000 mm, 27.4000 mm): PCB text 'K1 G5LE-1 DC24  F1 BLADE' on B.Silkscreen
+    @(21.3000 mm, 27.4000 mm): PTH pad 2 [/BRAKE_24V] of F1
+
+** Found 24 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(3.5000 mm, 18.0000 mm): PTH pad 2 [/E_24V] of K1
+    @(15.5000 mm, 30.2000 mm): PTH pad 4 [/E_24V] of K1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.7600 mm, 10.3000 mm): PTH pad 1 [/E_24V] of J1
+    @(3.5000 mm, 18.0000 mm): PTH pad 2 [/E_24V] of K1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.5000 mm, 30.2000 mm): PTH pad 4 [/E_24V] of K1
+    @(35.9000 mm, 20.1500 mm): Pad 1 [/E_24V] of D9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(9.6800 mm, 10.3000 mm): PTH pad 2 [/GND] of J1
+    @(15.5000 mm, 18.0000 mm): PTH pad 5 [/GND] of K1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.5000 mm, 18.0000 mm): PTH pad 5 [/GND] of K1
+    @(35.9000 mm, 15.8500 mm): Pad 2 [/GND] of D9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(4.6000 mm, 39.6000 mm): PTH pad 1 [/BRAKE_24V] of J2
+    @(23.4500 mm, 39.6000 mm): PTH pad 1 [/BRAKE_24V] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(21.3000 mm, 23.9000 mm): PTH pad 2 [/BRAKE_24V] of F1
+    @(21.3000 mm, 27.4000 mm): PTH pad 2 [/BRAKE_24V] of F1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(23.4500 mm, 39.6000 mm): PTH pad 1 [/BRAKE_24V] of J3
+    @(21.3000 mm, 27.4000 mm): PTH pad 2 [/BRAKE_24V] of F1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(26.0000 mm, 20.1500 mm): Pad 1 [/BRAKE_24V] of D1 on F.Cu
+    @(21.3000 mm, 23.9000 mm): PTH pad 2 [/BRAKE_24V] of F1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.7000 mm, 20.1500 mm): Pad 1 [/BRAKE_24V] of D2 on F.Cu
+    @(26.0000 mm, 20.1500 mm): Pad 1 [/BRAKE_24V] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.7000 mm, 20.1500 mm): Pad 1 [/BRAKE_24V] of D2 on F.Cu
+    @(28.6000 mm, 10.3000 mm): PTH pad 1 [/BRAKE_24V] of J4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(9.6800 mm, 39.6000 mm): PTH pad 2 [/BRK_L-] of J2
+    @(14.7600 mm, 39.6000 mm): PTH pad 3 [/BRK_L-] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.7600 mm, 39.6000 mm): PTH pad 3 [/BRK_L-] of J2
+    @(26.0000 mm, 24.8500 mm): Pad 2 [/BRK_L-] of D3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(26.0000 mm, 15.8500 mm): Pad 2 [/BRK_L-] of D1 on F.Cu
+    @(26.0000 mm, 24.8500 mm): Pad 2 [/BRK_L-] of D3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(26.0000 mm, 24.8500 mm): Pad 2 [/BRK_L-] of D3 on F.Cu
+    @(36.1000 mm, 29.0000 mm): PTH pad 1 [/BRK_L-] of J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(23.5200 mm, 10.3000 mm): PTH pad 2 [/SW_REL] of J4
+    @(26.0000 mm, 29.1500 mm): Pad 1 [/SW_REL] of D3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(26.0000 mm, 29.1500 mm): Pad 1 [/SW_REL] of D3 on F.Cu
+    @(30.7000 mm, 29.1500 mm): Pad 1 [/SW_REL] of D4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(28.5300 mm, 39.6000 mm): PTH pad 2 [/BRK_R-] of J3
+    @(33.6100 mm, 39.6000 mm): PTH pad 3 [/BRK_R-] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.7000 mm, 15.8500 mm): Pad 2 [/BRK_R-] of D2 on F.Cu
+    @(30.7000 mm, 24.8500 mm): Pad 2 [/BRK_R-] of D4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.7000 mm, 24.8500 mm): Pad 2 [/BRK_R-] of D4 on F.Cu
+    @(36.1000 mm, 26.5000 mm): PTH pad 2 [/BRK_R-] of J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.6100 mm, 39.6000 mm): PTH pad 3 [/BRK_R-] of J3
+    @(36.1000 mm, 26.5000 mm): PTH pad 2 [/BRK_R-] of J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(3.5000 mm, 30.2000 mm): PTH pad 3 [/+24V_TB] of K1
+    @(4.6000 mm, 10.3000 mm): PTH pad 3 [/+24V_TB] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(21.3000 mm, 16.0000 mm): PTH pad 1 [/COM] of F1
+    @(9.5000 mm, 16.0000 mm): PTH pad 1 [/COM] of K1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(21.3000 mm, 19.5000 mm): PTH pad 1 [/COM] of F1
+    @(21.3000 mm, 16.0000 mm): PTH pad 1 [/COM] of F1
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

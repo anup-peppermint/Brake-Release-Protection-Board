@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "brake_board")(type "KiCad")(uri "${KIPRJMOD}/lib/brake_board.pretty")(options "")(descr "Project footprints: Robu blade fuse holder"))
+)
